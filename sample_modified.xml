@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<organization>
+  <metadata>
+    <version>1.1</version>
+    <companyName>Tech Corp International</companyName>
+    <founded>2010</founded>
+  </metadata>
+  <departments>
+    <department id="D001">
+      <name>Engineering</name>
+      <manager>John Smith</manager>
+      <budget>600000</budget>
+      <employees>
+        <employee id="E001">
+          <name>Alice Johnson</name>
+          <title>Senior Engineer</title>
+          <salary>105000</salary>
+        </employee>
+        <employee id="E002">
+          <name>Bob Wilson</name>
+          <title>Senior Engineer</title>
+          <salary>85000</salary>
+        </employee>
+        <employee id="E004">
+          <name>Eve Martinez</name>
+          <title>DevOps Engineer</title>
+          <salary>90000</salary>
+        </employee>
+      </employees>
+    </department>
+    <department id="D002">
+      <name>Sales</name>
+      <manager>Mary Brown</manager>
+      <budget>350000</budget>
+      <employees>
+        <employee id="E003">
+          <name>Carol Davis</name>
+          <title>VP Sales</title>
+          <salary>120000</salary>
+        </employee>
+        <employee id="E005">
+          <name>Frank Thompson</name>
+          <title>Sales Executive</title>
+          <salary>75000</salary>
+        </employee>
+      </employees>
+    </department>
+    <department id="D004">
+      <name>Marketing</name>
+      <manager>Grace Kelly</manager>
+      <budget>200000</budget>
+    </department>
+  </departments>
+  <locations>
+    <office country="USA" city="New York" zipCode="10001" />
+    <office country="USA" city="Austin" zipCode="78701" />
+    <office country="UK" city="London" zipCode="SW1A 1AA" />
+    <office country="Canada" city="Toronto" zipCode="M5H 2N2" />
+  </locations>
+  <settings>
+    <timezone>UTC</timezone>
+    <currency>USD</currency>
+  </settings>
+</organization>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<organization>
+  <metadata>
+    <version>1.0</version>
+    <companyName>Tech Corp</companyName>
+  </metadata>
+  <departments>
+    <department id="D001">
+      <name>Engineering</name>
+      <manager>John Smith</manager>
+      <budget>500000</budget>
+      <employees>
+        <employee id="E001">
+          <name>Alice Johnson</name>
+          <title>Senior Engineer</title>
+          <salary>95000</salary>
+        </employee>
+        <employee id="E002">
+          <name>Bob Wilson</name>
+          <title>Junior Engineer</title>
+          <salary>65000</salary>
+        </employee>
+      </employees>
+    </department>
+    <department id="D002">
+      <name>Sales</name>
+      <manager>Mary Brown</manager>
+      <budget>300000</budget>
+      <employees>
+        <employee id="E003">
+          <name>Carol Davis</name>
+          <title>Sales Manager</title>
+          <salary>80000</salary>
+        </employee>
+      </employees>
+    </department>
+    <department id="D003">
+      <name>Operations</name>
+      <manager>David Lee</manager>
+      <budget>250000</budget>
+    </department>
+  </departments>
+  <locations>
+    <office country="USA" city="New York" zipCode="10001" />
+    <office country="USA" city="San Francisco" zipCode="94102" />
+    <office country="UK" city="London" zipCode="SW1A 1AA" />
+  </locations>
+</organization>

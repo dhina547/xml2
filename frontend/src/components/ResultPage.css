@@ -1,0 +1,284 @@
+/* Result Page Styles */
+
+.result-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  gap: 15px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.result-header h1 {
+  flex: 1;
+  min-width: 200px;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+}
+
+.result-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.result-actions .btn {
+  white-space: nowrap;
+}
+
+.alert {
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.alert-danger {
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  color: #721c24;
+}
+
+.alert-info {
+  background-color: #d1ecf1;
+  border: 1px solid #bee5eb;
+  color: #0c5460;
+}
+
+.diff-container {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.diff-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Override react-diff-viewer styles */
+:global(.react-diff-viewer) {
+  border-radius: 8px !important;
+  border: 1px solid #ddd !important;
+  overflow: hidden;
+}
+
+:global(.react-diff-viewer-wrapper) {
+  display: flex !important;
+  gap: 0 !important;
+}
+
+:global(.react-diff-viewer-block) {
+  flex: 1 !important;
+  overflow-x: auto !important;
+}
+
+:global(.react-diff-viewer-array-row) {
+  display: grid !important;
+  grid-template-columns: 50% 50% !important;
+  gap: 0 !important;
+}
+
+:global(.react-diff-viewer-tag) {
+  text-align: center !important;
+  padding: 10px !important;
+  background-color: #f0f0f0 !important;
+  border-bottom: 1px solid #ddd !important;
+}
+
+:global(.react-diff-viewer-gutter) {
+  min-width: 50px !important;
+  padding: 5px !important;
+  background-color: #f9f9f9 !important;
+  color: #999 !important;
+  text-align: right !important;
+  border-right: 1px solid #ddd !important;
+  font-size: 0.85rem !important;
+}
+
+.details-container {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.details-container .btn {
+  margin-bottom: 20px;
+  font-weight: 600;
+  padding: 10px 20px;
+}
+
+.differences-list {
+  overflow-x: auto;
+}
+
+.differences-list table {
+  margin-bottom: 0;
+}
+
+.differences-list th {
+  background-color: #f8f9fa;
+  font-weight: 700;
+  color: #333;
+  border-bottom: 2px solid #dee2e6;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+}
+
+.differences-list td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.differences-list .diff-row {
+  transition: background-color 0.2s;
+}
+
+.differences-list .diff-row:hover {
+  background-color: #f9f9f9;
+}
+
+.differences-list .diff-row.diff-added {
+  background-color: #f0f9f6;
+}
+
+.differences-list .diff-row.diff-removed {
+  background-color: #fdf7f6;
+}
+
+.differences-list .diff-row.diff-modified {
+  /* Highlight modified rows in a stronger yellow */
+  background-color: #fff8b3;
+}
+
+/* Side‑by‑side diff viewer line highlighting */
+.react-diff-viewer .diff-row.diff-added {
+  background-color: #e6ffed !important; /* green */
+}
+.react-diff-viewer .diff-row.diff-removed {
+  background-color: #ffeef0 !important; /* red */
+}
+.react-diff-viewer .diff-row.diff-modified {
+  background-color: #fff8b3 !important; /* yellow for modified */
+}
+
+.path-cell {
+  font-family: "Monaco", "Menlo", "Courier New", monospace;
+  font-size: 0.9rem;
+  color: #555;
+  word-break: break-all;
+  max-width: 300px;
+}
+
+.details-cell {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.details-cell strong {
+  color: #333;
+}
+
+.badge {
+  font-size: 0.75rem;
+  padding: 5px 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.badge.bg-success {
+  background-color: #28a745 !important;
+}
+
+.badge.bg-danger {
+  background-color: #dc3545 !important;
+}
+
+.badge.bg-warning {
+  background-color: #ffc107 !important;
+  color: #333 !important;
+}
+
+.badge.bg-secondary {
+  background-color: #6c757d !important;
+}
+
+/* Responsive styles */
+@media (max-width: 1024px) {
+  :global(.react-diff-viewer-array-row) {
+    grid-template-columns: 100% !important;
+  }
+
+  :global(.react-diff-viewer-block:nth-child(2)) {
+    border-top: 2px solid #ddd !important;
+  }
+
+  .path-cell {
+    max-width: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .result-container {
+    padding: 15px;
+  }
+
+  .result-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .result-header h1 {
+    order: 2;
+  }
+
+  .result-header button:first-child {
+    order: 1;
+  }
+
+  .result-actions {
+    order: 3;
+    width: 100%;
+  }
+
+  .result-actions button {
+    flex: 1;
+    min-width: 100px;
+  }
+
+  .diff-title {
+    font-size: 1.2rem;
+  }
+
+  .differences-list td {
+    padding: 10px 8px;
+  }
+
+  .path-cell {
+    max-width: 150px;
+    font-size: 0.8rem;
+  }
+
+  .details-cell {
+    font-size: 0.8rem;
+  }
+}
